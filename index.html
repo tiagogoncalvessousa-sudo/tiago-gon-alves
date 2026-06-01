@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <!-- Vincula o arquivo CSS separado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>O equilíbrio essencial entre produção e meio ambiente</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="contexto">
+            <h2>Contexto do Agrinho 2026</h2>
+            <p>Garantir alimentos para o mundo exige o uso inteligente da tecnologia. Defensivos agrícolas protegem as lavouras, mas seu uso deve ser milimétrico para não prejudicar os ecossistemas. Use o simulador abaixo para entender como as decisões corretas geram equilíbrio.</p>
+        </section>
+
+        <!-- Seção Interativa -->
+        <section id="simulador">
+            <h2>Simulador de Manejo Sustentável</h2>
+            <p>Altere os parâmetros do campo abaixo e veja o impacto direto na nota de sustentabilidade da propriedade rural:</p>
+            
+            <div class="simulador-box">
+                <div class="controles">
+                    <div>
+                        <label for="tecnologia">Método de Aplicação:</label>
+                        <select id="tecnologia">
+                            <option value="tradicional">Pulverização Tradicional (Maior risco de deriva)</option>
+                            <option value="precisao">Drones e Sensores de Precisão (+ Eficiência)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="epi">Uso de EPI (Equipamento de Proteção):</label>
+                        <select id="epi">
+                            <option value="nao">Não Utilizado (Incorreto)</option>
+                            <option value="sim">100% Utilizado pelo Operador (Seguro)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="manejo">Estratégia de Controle:</label>
+                        <select id="manejo">
+                            <option value="quimico">Apenas Químico Calendarizado</option>
+                            <option value="mip">Manejo Integrado (MIP + Defensivos Biológicos)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label>Pontuação de Sustentabilidade da Fazenda:</label>
+                <div class="barra-container">
+                    <div id="barraProgresso" class="barra-preenchimento"></div>
+                </div>
+                
+                <div id="resultado" class="resultado-texto">Analisando dados...</div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Projeto Educacional Interativo — Alinhado ao Programa Agrinho 2026</p>
+    </footer>
+
+    <!-- Vincula o arquivo JavaScript separado -->
+    <script src="script.js"></script>
+</body>
+</html>
